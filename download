@@ -1,0 +1,14 @@
+# Bot Token (obtido do @BotFather)
+BOT_TOKEN=8770114318:AAFsYRpVU4389bZhXYmFHhhTmWh2J-Ntvyo
+
+# ID do Telegram da administradora
+ADMIN_ID=1073887837
+
+# ID da planilha do Google Sheets
+GOOGLE_SHEETS_ID=1WgAbBINjqU37XhFyqAKzJgD1uKY8f5MFux_p0XLnX_0
+
+# Credenciais do Google (será configurado depois)
+GOOGLE_CREDENTIALS_JSON=
+
+# Chave da API OpenAI (para gerar mensagens personalizadas)
+OPENAI_API_KEY=
